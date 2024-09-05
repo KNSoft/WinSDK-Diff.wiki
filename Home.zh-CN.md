@@ -39,3 +39,14 @@ Git命令：`git diff BranchOld..BranchNew`
 例如，要得到`10.0.17763.0`与`10.0.17134.0`对比的新增变化，参考[https://github.com/KNSoft/WinSDK-Diff/compare/10.0.17134.0...10.0.17763.0](https://github.com/KNSoft/WinSDK-Diff/compare/10.0.17134.0...10.0.17763.0)或运行`git diff 10.0.17134.0..10.0.17763`。
 
 建议使用像[TortoiseGit](https://github.com/TortoiseGit/TortoiseGit)这样本地有图形化界面的Git工具来进行`diff`操作。
+
+## 声明
+
+本项目内容原样来自公开的Windows SDK/WDK，仅供了解其中内容和变化。要使用Windows SDK/WDK，参考Microsoft官方站点和协议。
+
+相关官方链接：
+
+[Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/)  
+[Windows SDK Archive](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/)  
+[Download the Windows Driver Kit (WDK)](https://learn.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk)  
+[Other WDK downloads](https://learn.microsoft.com/en-us/windows-hardware/drivers/other-wdk-downloads)
