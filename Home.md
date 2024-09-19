@@ -7,13 +7,13 @@
 
 [WinSDK-Diff](https://github.com/KNSoft/WinSDK-Diff) records Windows SDK/WDK each main release since `10.0.14393.0 (Windows 10 1607 Redstone)`, in order to compare the differences easily and clearly.
 
-## Structure
+## Repository content
 
 The name of each branch is the corresponding Windows SDK/WDK main release version number, aka the version number you see in the `%ProgramFiles(x86)%\Windows Kits\10\Include` folder. The content contains `Include` and `Source` folders.
 
 | Branch | Conjunct OS | SDK Version | WDK Version |
 | :--- | :--- | :--- | :--- |
-| 10.0.26100.0 | Windows 11 24H2 | 10.0.26100.1 | 10.0.26100.1 |
+| 10.0.26100.0 | Windows 11 24H2 | 10.0.26100.1 | 10.0.26100.1591 |
 | 10.0.22621.0 | Windows 11 22H2 | 10.0.22621.3233 | 10.0.22621.2428 |
 | 10.0.22000.0 | Windows 11 21H2 | 10.0.22000.832 | 10.0.22000.1 |
 | 10.0.20348.0 | Windows Server 2022 (21H2) | 10.0.20348.1 | 10.0.20348.1 |
