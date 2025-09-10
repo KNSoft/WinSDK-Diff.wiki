@@ -38,7 +38,7 @@ Git command: `git diff BranchOld..BranchNew`
 
 For example, to get what's new in `10.0.17763.0` compared to `10.0.17134.0`, see [https://github.com/KNSoft/WinSDK-Diff/compare/10.0.17134.0...10.0.17763.0](https://github.com/KNSoft/WinSDK-Diff/compare/10.0.17134.0...10.0.17763.0) or run `git diff 10.0.17134.0..10.0.17763`.
 
-Use a local Git tool with UI like [TortoiseGit](https://github.com/TortoiseGit/TortoiseGit) to run the `diff` operation is recommanded.
+Use a local Git tool with UI like [TortoiseGit](https://github.com/TortoiseGit/TortoiseGit) to run the `diff` operation is recommended.
 
 ## Notice
 
