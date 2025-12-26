@@ -46,7 +46,7 @@ Git命令：`git diff BranchOld..BranchNew`
 
 相关官方链接：
 
-[Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/)  
-[Windows SDK Archive](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/)  
+[Windows SDK](https://learn.microsoft.com/en-us/windows/apps/windows-sdk/)  
+[Windows SDK downloads](https://learn.microsoft.com/en-us/windows/apps/windows-sdk/downloads)  
 [Download the Windows Driver Kit (WDK)](https://learn.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk)  
 [Other WDK downloads](https://learn.microsoft.com/en-us/windows-hardware/drivers/other-wdk-downloads)

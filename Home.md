@@ -46,7 +46,7 @@ The content of this project is from the public Windows SDK/WDK as is, and is onl
 
 Related offical links:
 
-[Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/)  
-[Windows SDK Archive](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/)  
+[Windows SDK](https://learn.microsoft.com/en-us/windows/apps/windows-sdk/)  
+[Windows SDK downloads](https://learn.microsoft.com/en-us/windows/apps/windows-sdk/downloads)  
 [Download the Windows Driver Kit (WDK)](https://learn.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk)  
 [Other WDK downloads](https://learn.microsoft.com/en-us/windows-hardware/drivers/other-wdk-downloads)
