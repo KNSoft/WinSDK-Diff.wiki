@@ -13,7 +13,7 @@ The name of each branch is the corresponding Windows SDK/WDK main release versio
 
 | Branch | Conjunct OS | SDK Version | WDK Version |
 | :--- | :--- | :--- | :--- |
-| 10.0.28000.0 | Windows 11 26H1 | 10.0.28000.2114 | 10.0.28000.1839 |
+| 10.0.28000.0 | Windows 11 26H1 | 10.0.28000.2526 | 10.0.28000.2526 |
 | 10.0.26100.0 | Windows 11 25H2 | 10.0.26100.7705 | 10.0.26100.6584 |
 | 10.0.22000.0 | Windows 11 21H2 | 10.0.22000.832 | 10.0.22000.1 |
 | 10.0.20348.0 | Windows Server 2022 (21H2) | 10.0.20348.3330 | 10.0.20348.1 |
